@@ -7,7 +7,7 @@ First I have installed the MongoDB and node.js as mentioned and downloaded the s
 
 The source code contains everything for building a web application for library management system. We were asked to add the update and delete functionality for the application.
 
-I have updated the book.js in routes folder to provide the navigation between the pages.
+I have updated the [book.js](https://github.com/tdctkz/Web_ICP7/blob/main/sources/routes/book.js) in routes folder to provide the navigation between the pages.
 
 I have updated the book-edit-component.html and book-edit-component.ts files so that book details can be edited and deleted.
 
@@ -17,4 +17,3 @@ Finally, I have changed the UI for the library management system application.
 
 ## Source code:
 
-[book.js](https://github.com/tdctkz/Web_ICP7/blob/main/sources/routes/book.js)
