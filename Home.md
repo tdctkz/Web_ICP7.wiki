@@ -1,9 +1,12 @@
 # Welcome to the Web_ICP7 wiki!
-***
 ### In Class Programming (ICP):
-
 In the above use case, implement update and delete functionality (user should able to update the book details and delete the book from the database) Note: Change the UI if you are going to use the given code.
 ***
+
+GitHub Link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP7-tdctkz](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-tdctkz)
+
+***
+
 * Firstly, I installed MongoDB and Node.js as instructed, and downloaded the source code from the links provided.
 
 * The source code includes everything needed to create an online library management system. What I need to do is add update and delete functionality to the application.
@@ -14,6 +17,8 @@ In the above use case, implement update and delete functionality (user should ab
 
 * Then I installed the MongoDB server, install node modules (command: '**npm install**'), and started the Node server (command: '**npm run start**'). The web page is accessible through localhost (**http://localhost:3000/**) to display and interact with the application.
 
-## Source code:
+## [Sources code](https://github.com/tdctkz/Web_ICP7/tree/main/sources):
+
+## [Output](https://github.com/tdctkz/Web_ICP7/tree/main/documents)
 
 
