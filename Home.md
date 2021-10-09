@@ -17,8 +17,30 @@ GitHub Link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP7-tdctkz](http
 
 * Then I installed the MongoDB server, install node modules (command: '**npm install**'), and started the Node server (command: '**npm run start**'). The web page is accessible through localhost (**http://localhost:3000/**) to display and interact with the application.
 
-## [Sources code](https://github.com/tdctkz/Web_ICP7/tree/main/sources):
+![](https://github.com/tdctkz/Web_ICP7/blob/main/documents/mongo3.png)
 
+## [Sources code](https://github.com/tdctkz/Web_ICP7/tree/main/sources):
+[https://github.com/tdctkz/Web_ICP7/tree/main/sources/src/app](https://github.com/tdctkz/Web_ICP7/tree/main/sources/src/app)
 ## [Output](https://github.com/tdctkz/Web_ICP7/tree/main/documents)
+
+Home page
+![](https://github.com/tdctkz/Web_ICP7/blob/main/documents/output1.png)
+
+Add a book
+![](https://github.com/tdctkz/Web_ICP7/blob/main/documents/output2.png)
+![](https://github.com/tdctkz/Web_ICP7/blob/main/documents/output3.png)
+
+Mongo
+![](https://github.com/tdctkz/Web_ICP7/blob/main/documents/mongo.png)
+
+Add another book
+![](https://github.com/tdctkz/Web_ICP7/blob/main/documents/output6.png)
+![](https://github.com/tdctkz/Web_ICP7/blob/main/documents/output7.png)
+
+Mongo
+![](https://github.com/tdctkz/Web_ICP7/blob/main/documents/mongo2.png)
+
+
+
 
 
